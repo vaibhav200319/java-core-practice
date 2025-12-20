@@ -1,31 +1,14 @@
-package BankAccountSystem;
+package OOPsPractice;
 
 public class BankAccount {
-    private String accountHolder;
-    private double balance;
 
-    public BankAccount(String accountHolder, double balance){
-        this.accountHolder = accountHolder;
-        this.balance = balance;
+    private int balance = 1000;
+
+    void deposite(int amount) {
+        balance += amount;
     }
-    public String getAccountHolder(){
-        return accountHolder;
+    void showBalance(){
+        System.out.println("Balance : "+balance);
     }
-    public double getBalance(){
-        return balance;
-    }
-    public void deposit(double amount){
-        if(amount > 0){
-            balance += amount;
-        }else {
-            System.out.println("Invalid deposit amount");
-        }
-    }
-    public void withdraw(double amount){
-        if(amount > 0 && amount <= balance){
-            balance -= amount;
-        }else {
-            System.out.println("Insufficient balance or invalid amount");
-        }
-    }
+
 }
